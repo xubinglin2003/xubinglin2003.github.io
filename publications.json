@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Chinese Adverse Drug Reaction Detection with Large Language Models",
+    "year": "2025",
+    "type": "Undergraduate Thesis Project",
+    "note": "Research Project",
+    "description": [
+      "Constructed a Chinese ADR dataset for 13 drugs based on WHO ATC classification using social media data.",
+      "Designed a multi-stage pipeline combining rule-based cleaning, LLM filtering, pre-labeling, and manual verification.",
+      "Evaluated GPT-3.5, Llama-3.1-70B, and Qwen2.5-32B for ADR detection and entity recognition.",
+      "Applied LoRA fine-tuning on Qwen2.5-7B with a two-stage strategy, improving F1 score by 32%."
+    ]
+  }
+  ,
+  {
+    "title": "Scholar Compass: Academic Advisor Discovery Platform",
+    "year": "2025",
+    "type": "Course Project",
+    "note": "Research-Oriented System Project",
+    "description": [
+      "Built a large-scale Neo4j knowledge graph with 350K scholars and 900K relationships from OpenAlex.",
+      "Developed Python-based ETL pipelines extracting 17 key academic metadata fields.",
+      "Designed graph schema to support RAG-based question answering and collaboration network visualization.",
+      "Optimized graph query APIs to achieve sub-900ms real-time response."
+    ]
+  }
+]
